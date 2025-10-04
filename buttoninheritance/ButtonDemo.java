@@ -33,6 +33,7 @@ public class ButtonDemo extends JFrame {
         txStateURLButton.addActionListener(open); // Add ActionURL as the listener to the button
         srpButton.addActionListener(open); // same here
         ocpButton.addActionListener(open); // same here
+        mybuttonurl.addActionListener(open);
 
         // Now that we moved things around, boom: instances now correspond to ActionURL.
 
