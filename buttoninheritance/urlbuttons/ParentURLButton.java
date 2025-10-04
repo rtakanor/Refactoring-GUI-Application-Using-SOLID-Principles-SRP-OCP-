@@ -14,6 +14,8 @@ import java.awt.Desktop;
 public class ParentURLButton implements ActionListener {
     protected String url;
 
+    public ParentURLButton(String text, String url){} // just to check if this fixes the problem 
+
     public ParentURLButton(String text, String url, Color colorSomething) {
         super(text);
         this.url = url;
