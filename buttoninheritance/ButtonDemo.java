@@ -25,7 +25,7 @@ public class ButtonDemo extends JFrame {
         txStateURLButton.setForeground(Color.WHITE); //change letters to color white for better view
         SRPButton srpButton = new SRPButton("SRP", "https://www.youtube.com/watch?v=MPp4A4F6rQI&t=359s");
         OCPButton ocpButton = new OCPButton("OCP", "https://www.youtube.com/watch?v=j9G-1TF9KkQ");
-        MyButtonURL mybuttonurl = new MyButtonURL("YOUTUBE", "https://www.youtube.com/watch?v=l91QeZ7AUag");
+        MyButtonURL mybuttonurl = new MyButtonURL("Gen Z Info", "https://www.bbc.co.uk/bitesize/articles/zx6qg2p"); // the reason why most of the students struggle at paying attention ngl
         mybuttonurl.setForeground(Color.WHITE);
         ParentDrawingButton drawingButton = new CosineDrawingButton("Cosine Plotter");
         ParentDrawingButton drawingButton1 = new SineDrawingButton("Sine Plotter");
@@ -33,6 +33,7 @@ public class ButtonDemo extends JFrame {
         txStateURLButton.addActionListener(open); // Add ActionURL as the listener to the button
         srpButton.addActionListener(open); // same here
         ocpButton.addActionListener(open); // same here
+        mybuttonurl.addActionListener(open);
 
         // Now that we moved things around, boom: instances now correspond to ActionURL.
 
