@@ -11,7 +11,7 @@ import java.awt.Dimension;
 import java.awt.Desktop;
 
 // Parent class: URL Buttons
-public class ParentURLButton implements ActionListener {
+public class ParentURLButton extends JButton implements ActionListener {
     protected String url;
 
     public ParentURLButton(String text, String url){
