@@ -2,8 +2,7 @@ package buttoninheritance.urlbuttons;
 
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener; 
-// import java.io.IOException; we will use this later for the pop-ups (got myself ahead)
-// import java.net.URISyntaxException;
+import javax.swing.JOptionPane; // import to show pop-up messages
 import java.net.URI;
 import java.awt.Desktop;
 
@@ -13,12 +12,17 @@ public class ActionURL implements ActionListener {
         String url = e.getActionCommand(); 
         openBrowser(url); // Now, this is when we're calling the method accordingly
     }
-        private void openBrowser(String url) {
+        private void openBrowser(String url) { // neeed to implement the pop-ups here
         if (Desktop.isDesktopSupported()) {
             try {
+                // pop-up message to inform the user that the URL is being opened (optional implementation just for the sake of it)
                 Desktop.getDesktop().browse(new URI(url));
+                JOptionPane.showMessageDialog(null, "Opening URL: " + url); //  implementation of the pop-up
             } catch (Exception ex) {
+                // show an error message if the string is not valid
                 ex.printStackTrace();
+                JOptionPane.showMessageDialog(null, "Failed to open: " + ex.getMessage(), "Error", JOptionPane.ERROR_MESSAGE);
+                // final implemetation of the error pop-up
             }
         } else {
             System.out.println("Desktop is not supported on this platform.");

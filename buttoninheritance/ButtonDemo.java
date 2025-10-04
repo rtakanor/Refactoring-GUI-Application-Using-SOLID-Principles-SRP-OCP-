@@ -3,8 +3,9 @@ package buttoninheritance;
 import buttoninheritance.drawingbuttons.CosineDrawingButton;
 import buttoninheritance.drawingbuttons.ParentDrawingButton;
 import buttoninheritance.drawingbuttons.SineDrawingButton;
-import buttoninheritance.urlbuttons.ActionURL; // new import to use the actionurl class 
-import buttoninheritance.urlbuttons.OCPButton; 
+import buttoninheritance.urlbuttons.ActionURL; // new import to use the actionurl class
+import buttoninheritance.urlbuttons.MyButtonURL; 
+import buttoninheritance.urlbuttons.OCPButton;
 import buttoninheritance.urlbuttons.ParentURLButton;
 import buttoninheritance.urlbuttons.SRPButton;
 import java.awt.*;
@@ -20,9 +21,12 @@ public class ButtonDemo extends JFrame {
 
         // Create buttons
        
-        ParentURLButton txStateURLButton = new ParentURLButton("TxState", "https://www.txst.edu/",Color.GREEN);
+        ParentURLButton txStateURLButton = new ParentURLButton("TxState", "https://www.txst.edu/",new Color(102, 0, 0));
+        txStateURLButton.setForeground(Color.WHITE); //change letters to color white for better view
         SRPButton srpButton = new SRPButton("SRP", "https://www.youtube.com/watch?v=MPp4A4F6rQI&t=359s");
         OCPButton ocpButton = new OCPButton("OCP", "https://www.youtube.com/watch?v=j9G-1TF9KkQ");
+        MyButtonURL mybuttonurl = new MyButtonURL("YOUTUBE", "https://www.youtube.com/watch?v=l91QeZ7AUag");
+        mybuttonurl.setForeground(Color.WHITE);
         ParentDrawingButton drawingButton = new CosineDrawingButton("Cosine Plotter");
         ParentDrawingButton drawingButton1 = new SineDrawingButton("Sine Plotter");
         ActionURL open = new ActionURL(); // Create an instance of ActionURL to handle URL opening
@@ -39,6 +43,7 @@ public class ButtonDemo extends JFrame {
         add(ocpButton);
         add(drawingButton);
         add(drawingButton1);
+        add(mybuttonurl);
     }
 
     public static void main(String[] args) {

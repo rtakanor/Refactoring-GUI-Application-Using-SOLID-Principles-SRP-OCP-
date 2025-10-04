@@ -1,19 +1,13 @@
 package buttoninheritance.drawingbuttons;
-
-import java.awt.*;
-import java.awt.event.ActionEvent;
-import java.awt.event.ActionListener;
-import java.util.ArrayList;
-import java.util.List;
-import javax.swing.*;
 import buttoninheritance.trigdrawingfunctions.CosineDrawer;
+import java.awt.Color;
 import javax.swing.JFrame;
 
 
 public class CosineDrawingButton extends ParentDrawingButton {
 
     public CosineDrawingButton(String text) {
-        super(text);
+        super(text,new Color(255, 215, 0));
     }
 
     @Override
