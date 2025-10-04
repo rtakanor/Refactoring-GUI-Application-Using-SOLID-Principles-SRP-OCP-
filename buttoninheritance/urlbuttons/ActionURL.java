@@ -2,8 +2,6 @@ package buttoninheritance.urlbuttons;
 
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener; 
-import java.io.IOException; // now we will use these for the pop-ups
-import java.net.URISyntaxException; // same here
 import javax.swing.JOptionPane; // import to show pop-up messages
 import java.net.URI;
 import java.awt.Desktop;
@@ -23,6 +21,8 @@ public class ActionURL implements ActionListener {
             } catch (Exception ex) {
                 // show an error message if the string is not valid
                 ex.printStackTrace();
+                JOptionPane.showMessageDialog(null, "Failed to open: " + ex.getMessage(), "Error", JOptionPane.ERROR_MESSAGE);
+                // final implemetation of the error pop-up
             }
         } else {
             System.out.println("Desktop is not supported on this platform.");
