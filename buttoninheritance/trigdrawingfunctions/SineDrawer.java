@@ -1,5 +1,6 @@
 package buttoninheritance.trigdrawingfunctions;
 
+import java.awt.Color;
 import java.awt.Graphics;
 import java.awt.Point;
 import java.awt.event.ActionEvent;
@@ -9,6 +10,7 @@ import java.util.List;
 import javax.swing.JPanel;
 import javax.swing.Timer;
 
+
 public class SineDrawer extends JPanel implements ActionListener {
     private final Timer timer;           // Timer to update the "x" coordinate
     private double angle = 0.0;          // Start angle
@@ -16,6 +18,7 @@ public class SineDrawer extends JPanel implements ActionListener {
 
     public SineDrawer() {
         points = new ArrayList<>();
+        setBackground(Color.BLACK);
         // Set up the timer to call actionPerformed method every 10 milliseconds
         timer = new Timer(10, this);
         timer.start();
@@ -24,6 +27,7 @@ public class SineDrawer extends JPanel implements ActionListener {
     @Override
     protected void paintComponent(Graphics g) {
         super.paintComponent(g);
+        g.setColor(Color.MAGENTA);
         for (Point point : points) {
             g.fillOval(point.x, point.y, 4, 4); // Draw each point as a small circle
         }
