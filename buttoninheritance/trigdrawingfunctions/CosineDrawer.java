@@ -17,6 +17,7 @@ public class CosineDrawer extends JPanel implements ActionListener {
 
     public CosineDrawer() {
         points = new ArrayList<>();
+        setBackground(Color.BLACK); //changing background color to black so it looks cool
         // Set up the timer to call actionPerformed method every 10 milliseconds
         timer = new Timer(10, this);
         timer.start();
