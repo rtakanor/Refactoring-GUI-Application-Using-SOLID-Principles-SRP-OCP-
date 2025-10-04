@@ -17,6 +17,7 @@ public class ParentURLButton extends JButton {
     public ParentURLButton(String text, String url, Color colorSomething) {
         super(text);
         this.url = url;
+        setActionCommand(this.url);  // setting the action command to the url for the ActionURL class to use
         setPreferredSize(new Dimension(150, 100));
     }
 

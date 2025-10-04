@@ -1,8 +1,9 @@
 package buttoninheritance;
 
-import buttoninheritance.drawingbuttons.ParentDrawingButton;
 import buttoninheritance.drawingbuttons.CosineDrawingButton;
-import buttoninheritance.urlbuttons.OCPButton;
+import buttoninheritance.drawingbuttons.ParentDrawingButton;
+import buttoninheritance.urlbuttons.ActionURL; // new import to use the actionurl class 
+import buttoninheritance.urlbuttons.OCPButton; 
 import buttoninheritance.urlbuttons.ParentURLButton;
 import buttoninheritance.urlbuttons.SRPButton;
 import java.awt.*;
@@ -17,12 +18,20 @@ public class ButtonDemo extends JFrame {
         setLayout(new FlowLayout());
 
         // Create buttons
+       
         ParentURLButton txStateURLButton = new ParentURLButton("TxState", "https://www.txst.edu/",Color.GREEN);
         SRPButton srpButton = new SRPButton("SRP", "https://www.youtube.com/watch?v=MPp4A4F6rQI&t=359s");
         OCPButton ocpButton = new OCPButton("OCP", "https://www.youtube.com/watch?v=j9G-1TF9KkQ");
         ParentDrawingButton drawingButton = new CosineDrawingButton("Cosine Plotter");
+        ActionURL open = new ActionURL(); // Create an instance of ActionURL to handle URL opening
+        txStateURLButton.addActionListener(open); // Add ActionURL as the listener to the button
+        srpButton.addActionListener(open); // same here
+        ocpButton.addActionListener(open); // same here
+
+        // Now that we moved things around, boom: instances now correspond to ActionURL.
 
         // Add buttons to the frame
+       
         add(txStateURLButton);
         add(srpButton);
         add(ocpButton);
