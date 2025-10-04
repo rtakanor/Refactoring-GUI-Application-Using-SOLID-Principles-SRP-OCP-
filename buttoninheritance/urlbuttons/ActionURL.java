@@ -21,8 +21,8 @@ public class ActionURL implements ActionListener {
             } catch (Exception ex) {
                 // show an error message if the string is not valid
                 ex.printStackTrace();
-                JOptionPane.showMessageDialog(null, "Failed to open: " + ex.getMessage(), "Error", JOptionPane.ERROR_MESSAGE);
-                // final implemetation of the error pop-up
+                JOptionPane.showMessageDialog(null, ex.getMessage(), "Error", JOptionPane.ERROR_MESSAGE); // UI improvement
+                // final implemetation of the error pop-up (final now)
             }
         } else {
             System.out.println("Desktop is not supported on this platform.");
