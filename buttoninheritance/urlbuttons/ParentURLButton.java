@@ -1,8 +1,8 @@
 package buttoninheritance.urlbuttons;
 
-import javax.swing.JButton;
 import java.awt.Color; 
 import java.awt.Dimension;
+import javax.swing.JButton;
 
 
 // Parent class: URL Buttons
@@ -14,9 +14,14 @@ public class ParentURLButton extends JButton {
         this(text, url, null);
     } // Call the other constructor with a null color to avoid duplication (might change later not sure)
 
-    public ParentURLButton(String text, String url, Color colorSomething) {
+    public ParentURLButton(String text, String url, Color bgColor) {
         super(text);
         this.url = url;
+    
+        if (bgColor != null) {           // si pasas un color, lo aplica
+            setBackground(bgColor);
+        }
+
         setActionCommand(this.url);  // setting the action command to the url for the ActionURL class to use
         setPreferredSize(new Dimension(150, 100));
     }
