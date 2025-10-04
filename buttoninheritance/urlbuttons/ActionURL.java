@@ -19,6 +19,7 @@ public class ActionURL implements ActionListener {
             try {
                 // pop-up message to inform the user that the URL is being opened (optional implementation just for the sake of it)
                 Desktop.getDesktop().browse(new URI(url));
+                JOptionPane.showMessageDialog(null, "Opening URL: " + url); //  implementation of the pop-up
             } catch (Exception ex) {
                 // show an error message if the string is not valid
                 ex.printStackTrace();
