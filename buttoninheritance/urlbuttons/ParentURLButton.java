@@ -1,15 +1,17 @@
 package buttoninheritance.urlbuttons;
 
-import java.awt.*;
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
 import java.io.IOException;
 import java.net.URI;
 import java.net.URISyntaxException;
 import javax.swing.JButton;
+import java.awt.Color; 
+import java.awt.Dimension;
+import java.awt.Desktop;
 
 // Parent class: URL Buttons
-public class ParentURLButton extends JButton implements ActionListener {
+public class ParentURLButton implements ActionListener {
     protected String url;
 
     public ParentURLButton(String text, String url, Color colorSomething) {
