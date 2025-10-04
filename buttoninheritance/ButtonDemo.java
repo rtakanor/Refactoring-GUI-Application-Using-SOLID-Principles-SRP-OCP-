@@ -2,6 +2,7 @@ package buttoninheritance;
 
 import buttoninheritance.drawingbuttons.CosineDrawingButton;
 import buttoninheritance.drawingbuttons.ParentDrawingButton;
+import buttoninheritance.drawingbuttons.SineDrawingButton;
 import buttoninheritance.urlbuttons.ActionURL; // new import to use the actionurl class 
 import buttoninheritance.urlbuttons.OCPButton; 
 import buttoninheritance.urlbuttons.ParentURLButton;
@@ -23,6 +24,7 @@ public class ButtonDemo extends JFrame {
         SRPButton srpButton = new SRPButton("SRP", "https://www.youtube.com/watch?v=MPp4A4F6rQI&t=359s");
         OCPButton ocpButton = new OCPButton("OCP", "https://www.youtube.com/watch?v=j9G-1TF9KkQ");
         ParentDrawingButton drawingButton = new CosineDrawingButton("Cosine Plotter");
+        ParentDrawingButton drawingButton1 = new SineDrawingButton("Sine Plotter");
         ActionURL open = new ActionURL(); // Create an instance of ActionURL to handle URL opening
         txStateURLButton.addActionListener(open); // Add ActionURL as the listener to the button
         srpButton.addActionListener(open); // same here
@@ -36,7 +38,7 @@ public class ButtonDemo extends JFrame {
         add(srpButton);
         add(ocpButton);
         add(drawingButton);
-
+        add(drawingButton1);
     }
 
     public static void main(String[] args) {
