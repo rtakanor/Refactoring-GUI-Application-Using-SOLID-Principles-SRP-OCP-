@@ -4,6 +4,7 @@ import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener; 
 import java.io.IOException; // now we will use these for the pop-ups
 import java.net.URISyntaxException; // same here
+import javax.swing.JOptionPane; // import to show pop-up messages
 import java.net.URI;
 import java.awt.Desktop;
 
@@ -16,8 +17,10 @@ public class ActionURL implements ActionListener {
         private void openBrowser(String url) { // neeed to implement the pop-ups here
         if (Desktop.isDesktopSupported()) {
             try {
+                // pop-up message to inform the user that the URL is being opened (optional implementation just for the sake of it)
                 Desktop.getDesktop().browse(new URI(url));
             } catch (Exception ex) {
+                // show an error message if the string is not valid
                 ex.printStackTrace();
             }
         } else {
